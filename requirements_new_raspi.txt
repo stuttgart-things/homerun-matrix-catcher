@@ -78,7 +78,7 @@ sense-hat==2.6.0
 simplejpeg==1.6.4
 simplejson==3.17.2
 six==1.16.0
-skywriter==0.0.7
+skywriter==0.0.8
 sn3218==1.2.7
 soupsieve==2.2.1
 spidev==3.5
